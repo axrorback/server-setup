@@ -1,0 +1,8 @@
+/axror
+/bin/
+/dist/
+*.test
+*.out
+coverage.*
+.idea/
+.vscode/
